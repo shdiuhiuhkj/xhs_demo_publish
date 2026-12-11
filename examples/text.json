@@ -1,0 +1,10 @@
+{
+  "event_id": "fixed-native-text-001",
+  "type": "publish",
+  "content": {
+    "format": "text",
+    "title": "发布链路测试",
+    "body": "这是一条发布链路测试。使用固定文案，验证从小红书原生文字编辑、提交到结果确认的完整流程。",
+    "tags": []
+  }
+}

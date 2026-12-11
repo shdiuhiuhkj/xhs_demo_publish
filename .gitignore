@@ -1,0 +1,10 @@
+.venv/
+.data/
+.env
+.env.*
+!.env.example
+.DS_Store
+# Local handoff notes contain account and run details.
+CONTEXT.md
+__pycache__/
+*.egg-info/

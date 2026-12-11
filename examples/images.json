@@ -1,0 +1,11 @@
+{
+  "event_id": "demo-images-001",
+  "type": "publish",
+  "content": {
+    "format": "images",
+    "title": "今天的小记录",
+    "body": "一张图片，一段记录。",
+    "tags": ["日常记录"],
+    "images": ["examples/your-image.jpg"]
+  }
+}

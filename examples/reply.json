@@ -1,0 +1,13 @@
+{
+  "event_id": "demo-reply-001",
+  "type": "reply",
+  "comment": {
+    "note_id": "replace-with-your-note-id",
+    "comment_id": "replace-with-comment-id",
+    "xsec_token": "replace-with-current-token",
+    "text": "这个思路很实用！"
+  },
+  "content": {
+    "body": "谢谢你的反馈，希望能帮你把第一步变得轻松一点。"
+  }
+}
